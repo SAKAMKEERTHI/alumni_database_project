@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Registration</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        form {
+            max-width: 500px;
+            margin: auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        input, textarea, button {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+        button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <h2 style="text-align:center;">Register as Alumni</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <input type="text" name="full_name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="number" name="graduation_year" placeholder="Graduation Year" required>
+        <input type="text" name="current_job" placeholder="Current Job">
+        <input type="url" name="linkedin_url" placeholder="LinkedIn URL">
+        <input type="url" name="github_url" placeholder="GitHub URL">
+        <input type="text" name="job_status" placeholder="Job Status (e.g. Looking, Hiring)">
+        <input type="text" name="interests" placeholder="Interests (e.g. AI, Web Dev)">
+        <textarea name="bio" placeholder="Short bio or message"></textarea>
+        <input type="file" name="resume" required>
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>

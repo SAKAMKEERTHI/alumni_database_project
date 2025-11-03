@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Directory</title>
+    <style>
+        body { font-family: Arial; margin: 40px; }
+        h2 { text-align: center; }
+        .card {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 8px;
+        }
+        .card h3 { margin: 0; }
+        .card p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <h2>Verified Alumni Directory</h2>
+    {% for alumni in alumni_list %}
+    <div class="card">
+        <h3>{{ alumni.full_name }}</h3>
+        <p><strong>Graduation Year:</strong> {{ alumni.graduation_year }}</p>
+        <p><strong>Current Job:</strong> {{ alumni.current_job }}</p>
+        <p><strong>Status:</strong> {{ alumni.job_status }}</p>
+        <p><strong>Interests:</strong> {{ alumni.interests }}</p>
+        <p><strong>Bio:</strong> {{ alumni.bio }}</p>
+        <p>
+            <a href="{{ alumni.linkedin_url }}">LinkedIn</a> |
+            <a href="{{ alumni.github_url }}">GitHub</a> |
+            <a href="/{{ alumni.resume_path }}">Resume</a>
+        </p>
+    </div>
+    {% endfor %}
+</body>
+</html>
